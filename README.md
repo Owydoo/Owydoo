@@ -1,20 +1,24 @@
-### Hi there 👋
+### Projets récents
 
-<!-- [![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=Owydoo&show_icons=true&theme=dark&include_all_commits=true&count_private=true)](https://github.com/Owydoo/github-readme-stats) -->
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Owydoo&langs_count=8&theme=dark)](https://github.com/Owydoo/github-readme-stats)
-
-<!--
-**Owydoo/Owydoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<table>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/Owydoo/gestion-flotte-logistique"><b>Gestion de flotte logistique</b></a> · Kotlin, Spring Boot, Kafka, Angular<br>
+      Suivi en temps réel d'une flotte de camions simulée sur une carte de France :
+      simulateur Python → Kafka → back-end hexagonal → carte MapLibre mise à jour en direct.<br><br>
+      <a href="https://github.com/Owydoo/gestion-flotte-logistique"><img src="https://raw.githubusercontent.com/Owydoo/gestion-flotte-logistique/main/docs/images/carte-web.jpg" alt="Carte en temps réel de la flotte de camions"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Owydoo/cpu_monitoring"><b>CPUMonitor</b></a> · Swift<br>
+      L'usage CPU dans la barre de menus macOS : historique, cœurs P/E, processus les plus gourmands.<br><br>
+      <a href="https://github.com/Owydoo/cpu_monitoring"><img src="https://raw.githubusercontent.com/Owydoo/cpu_monitoring/main/docs/screenshots/popover.png" alt="Panneau de CPUMonitor"></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Owydoo/network_monitoring"><b>WifiMonitor</b></a> · Swift<br>
+      Connexion bonne, instable ou coupée, d'un coup d'œil. Pensé pour travailler dans le train.<br><br>
+      <a href="https://github.com/Owydoo/network_monitoring"><img src="https://raw.githubusercontent.com/Owydoo/network_monitoring/main/docs/screenshots/popover.png" alt="Panneau de WifiMonitor"></a>
+    </td>
+  </tr>
+</table>
