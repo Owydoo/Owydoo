@@ -21,4 +21,12 @@
       <a href="https://github.com/Owydoo/network_monitoring"><img src="https://raw.githubusercontent.com/Owydoo/network_monitoring/main/docs/screenshots/popover.png" alt="Panneau de WifiMonitor"></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <a href="https://github.com/Owydoo/ytdl-mac-basic"><img align="left" width="260" src="https://raw.githubusercontent.com/Owydoo/ytdl-mac-basic/main/docs/screenshots/interface-fr.webp" alt="Interface de ytdl-mac-basic"></a>
+      <a href="https://github.com/Owydoo/ytdl-mac-basic"><b>ytdl-mac-basic</b></a> · Python<br>
+      <sub>Petit téléchargeur YouTube pour le terminal macOS, entièrement au clavier, basé sur yt-dlp :
+      on colle une URL, on choisit la qualité, c'est parti.</sub>
+    </td>
+  </tr>
 </table>
