@@ -17,7 +17,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Owydoo/network_monitoring"><b>WifiMonitor</b></a> · Swift<br>
-      Montre dans la barre de menus si le Wi-Fi tient le coup. Je l'ai fait pour savoir quand je peux travailler dans le train.<br><br>
+      Montre dans la barre de menus si le Wi-Fi tient le coup. Utile quand on travaille avec une connexion instable, comme dans le train.<br><br>
       <a href="https://github.com/Owydoo/network_monitoring"><img src="https://raw.githubusercontent.com/Owydoo/network_monitoring/main/docs/screenshots/popover.png" alt="Panneau de WifiMonitor"></a>
     </td>
   </tr>
